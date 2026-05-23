@@ -31,3 +31,6 @@ yarn-error.log
 *.ipr
 *.iws
 .idea/
+# Build artifacts
+.pnpm-store
+dist
